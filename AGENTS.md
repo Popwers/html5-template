@@ -74,7 +74,7 @@ php -S localhost:8000
 
 Edit `css/style.scss`. Leave `css/style.min.css` as compiler output.
 
-Color and type tokens live at the top of `css/style.scss`. Examples are `$bleu-fonce`, `$orange`, `$title-font` (`Chewy`), and `$regular-font` (`Montserrat`). `html { font-size: 20px }` so `1rem` is 20px. `:root` sets `--header-height: 80px`. Responsive blocks sit at the bottom at 992px, 767px, and 425px.
+Color and type tokens live at the top of `css/style.scss`. Examples are `$bleu-fonce`, `$orange`, `$title-font` (`Chewy`), and `$regular-font` (`Montserrat`). `html { font-size: 125% }` (20px at the browser default), so `1rem` is 20px. `:root` sets `--header-height: 80px`. Responsive blocks sit at the bottom at 992px, 767px, and 425px, currently empty placeholders.
 
 Use rem and those variables. Layout uses Bootstrap Grid classes such as `container`, `row`, and `col-*`.
 
@@ -82,7 +82,7 @@ Use rem and those variables. Layout uses Bootstrap Grid classes such as `contain
 
 Edit `js/main.js`. Leave `js/main.prod.js` as minifier output.
 
-Page scripts live in `(function ($) { $(document).ready(function () { ... }); })(jQuery);`. Owl Carousel only initializes when `.owl-carousel` exists. The burger toggle is `.burger` and `.mobile_menu`.
+Page scripts live in `(function ($) { $(document).ready(function () { ... }); })(jQuery);`. Owl Carousel only initializes when `.owl-carousel` exists. The burger toggle targets `.burger` and `.mobile_menu`, not yet used in `index.html` or the styles.
 
 Keep `defer` on jQuery, Owl, and `main.prod.js`. Keep `async` on `plugins.js`.
 
@@ -94,6 +94,5 @@ Keep `defer` on jQuery, Owl, and `main.prod.js`. Keep `async` on `plugins.js`.
 
 | Kind | Form | Example |
 | --- | --- | --- |
-| CSS classes | kebab-case | `.mobile-menu` |
+| CSS classes | kebab-case | `.owl-carousel` |
 | SCSS variables | `$` plus kebab-case | `$bleu-fonce` |
-| JS functions | camelCase | `closeAllSelect` |
